@@ -16,10 +16,5 @@ A cute tear-off advent-style calendar. Each day has a short Malayalam prayer. Pr
 ## Run locally
 Open `index.html` in a browser. To test the date lock, add `?testday=10` to the address (pretends today is 10 December).
 
-## Publish
-**GitHub:** create a new repository, then upload these files (Add file → Upload files) and commit.
-**Vercel:** vercel.com → Add New → Project → import the GitHub repository → Deploy. No build settings are needed. It is a static site.
-(Alternative: GitHub Pages → Settings → Pages → deploy from the `main` branch, root folder.)
-
 ## Contributing
 Please have a Malayalam speaker review any prayer text before it is added to `prayers.js`. Pull requests that fix wording or add translations are welcome.
